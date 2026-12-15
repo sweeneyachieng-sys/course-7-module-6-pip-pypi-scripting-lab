@@ -1,4 +1,5 @@
 from datetime import datetime
+
 import requests
 def fetch_data():
     url = "https://typicode.com"
@@ -44,3 +45,5 @@ if __name__ == "__main__":
         f"Fetched Post Title: {post_title}",
     ]
     generate_log(log_data)
+
+    
